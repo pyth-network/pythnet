@@ -1,5 +1,9 @@
 # Pythnet
 
+**Deprecated**:​ This repository targets the retired Pythnet appchain; see the [Pyth Core upgrade](https://docs.pyth.network/pro/pyth-core-upgrade) for the current architecture
+
+---
+
 Pythnet is an application-specific blockchain operated by Pyth's data providers. This blockchain is a computation
 substrate to securely combine the data provider's prices into a single aggregate price for each Pyth price feed. Pythnet
 forms the core of Pyth's off-chain price feeds that serve all blockchains.
